@@ -1,6 +1,6 @@
 ## Olá! Meu nome é Adrine Almeida 
 
- Sou estudante de ciências da computação, estou atualmente aprimorando minhas habilidade com JavaScript, CSS e HTML, passo boa parte do meu dia estudando e criando projetos pessoais,
+ Sou estudante de ciências da computação, estou atualmente aprimorando minhas habilidade com JavaScript, CSS e HTML e aprendendo React e PostgreSQL passo boa parte do meu dia estudando e     criando projetos pessoais,
  quando não estou estudando no meu tempo livre gosto de musculação  🏋️, assistir filmes 🎞️ e séries 📺 e ler livros 📚.
   <div style="display: inline_block"><br>
   <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
